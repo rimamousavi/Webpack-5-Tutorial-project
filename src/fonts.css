@@ -1,0 +1,42 @@
+/* تعریف فونت‌ها - فقط فرمت woff */
+
+/* وزن معمولی (Regular) */
+@font-face {
+    font-family: 'iranyekan';
+    font-style: normal;
+    font-weight: normal; /* یا 400 */
+    /* دقت کن: آدرس نسبی به پوشه fonts و نام دقیق فایل (بزرگی و کوچکی حروف مهم است) */
+    src: url('./fonts/IRANYekanWebRegular.woff') format('woff');
+}
+
+/* وزن ضخیم (Bold) */
+@font-face {
+    font-family: 'iranyekan';
+    font-style: normal;
+    font-weight: bold; /* یا 700 */
+    src: url('./fonts/IRANYekanWebBold.woff') format('woff');
+}
+
+/* وزن سبک (Light) */
+@font-face {
+    font-family: 'iranyekan';
+    font-style: normal;
+    font-weight: 300;
+    src: url('./fonts/IRANYekanWebLight.woff') format('woff');
+}
+
+/* وزن خیلی ضخیم (ExtraBold) */
+@font-face {
+    font-family: 'iranyekan';
+    font-style: normal;
+    font-weight: 800;
+    src: url('./fonts/IRANYekanWebExtraBold.woff') format('woff');
+}
+
+/* وزن متوسط (Medium) */
+@font-face {
+    font-family: 'iranyekan';
+    font-style: normal;
+    font-weight: 500;
+    src: url('./fonts/IRANYekanWebMedium.woff') format('woff');
+}
